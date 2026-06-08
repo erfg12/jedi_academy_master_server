@@ -1,0 +1,1 @@
+dpmaster -p 29060 -v 4 -g JediAcademy protocols=25,26,27 options=send-empty-servers,send-full-servers heartbeat=QuakeArena-1 --game-policy accept JediAcademy
